@@ -1,6 +1,6 @@
 {
   "name": "@wagoo/public-api",
-  "version": "0.0.1-alpha.1",
+  "version": "0.0.1-alpha.2",
   "description": "SDK officiel de l'API publique Wagoo pour Next.js et TypeScript",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -17,8 +17,9 @@
     "sdk",
     "nextjs"
   ],
+  "author": "Wagoo",
+  "license": "MIT",
   "devDependencies": {
-    "typescript": "^6.0.3",
-    "vitest": "^4.1.9"
+    "typescript": "^6.0.3"
   }
 }
